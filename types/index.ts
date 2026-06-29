@@ -131,6 +131,18 @@ export interface SpecialtyStats {
   avg_interest_level: number | null;
 }
 
+export interface LocationStats {
+  user_id: string;
+  location_id: string | null;
+  location_name: string | null;
+  session_count: number;
+  total_hours: number;
+  specialty_count: number;
+  physician_count: number;
+  first_session: string | null;
+  last_session: string | null;
+}
+
 export interface DashboardSummary {
   user_id: string;
   total_sessions: number;
